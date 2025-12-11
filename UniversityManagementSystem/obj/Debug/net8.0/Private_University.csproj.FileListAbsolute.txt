@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\Private_University\bin\Debug\net8.0\Private_University.exe
+C:\Users\hp\source\repos\Private_University\bin\Debug\net8.0\Private_University.deps.json
+C:\Users\hp\source\repos\Private_University\bin\Debug\net8.0\Private_University.runtimeconfig.json
+C:\Users\hp\source\repos\Private_University\bin\Debug\net8.0\Private_University.dll
+C:\Users\hp\source\repos\Private_University\bin\Debug\net8.0\Private_University.pdb
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.AssemblyInfo.cs
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.dll
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\refint\Private_University.dll
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.pdb
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\Private_University.genruntimeconfig.cache
+C:\Users\hp\source\repos\Private_University\obj\Debug\net8.0\ref\Private_University.dll
